@@ -20,9 +20,13 @@ html {
 }
 html, body {
 max-width: 100%;
+overflow-x: hidden;
 }
 body {
-background-color: rgb(0, 45, 80);
+background-color: white;
+margin-top: 60px;
+margin: 0;
+padding: 0;
 
 }
 main {
@@ -36,7 +40,7 @@ main {
 h2 {
    font-family: Arial, Helvetica, sans-serif;
    font-size: 9rem;
-   color: black;
+   color: rgb(0, 45, 80);
 }
 h3 {
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
@@ -50,8 +54,8 @@ h4 {
 }
 .main-nav {
    height:60px;
-   background-color: black;
    display: flex;
+   background-color:  rgb(0, 45, 80);;
    align-items: center;
    position: fixed;
    width: 100%;
@@ -81,7 +85,7 @@ h4 {
 }
 nav a:hover {
    background-color: lightskyblue;
-   color: black;
+   color:  rgb(0, 45, 80);;
 }
 .home-link {
    margin-left: auto;
@@ -107,7 +111,7 @@ video {
    width:100%;
    height:100%;
    display: block;
-   border: 3px solid white;
+   
 }
 .intro-text {
    padding: 2rem;
@@ -430,6 +434,10 @@ main {
   text-align: center;      
   min-height: 100vh;        
 }
+.top {
+   display:flex;
+   flex-direction: column;
+}
 .main-nav {
    margin-bottom: 10rem;
    width: 100%;
@@ -443,7 +451,7 @@ main {
    right: -100%;
    z-index: 10;
    width: 75%;
-   background-color: black;
+   background-color:  rgb(0, 45, 80);;
    box-shadow: -3px 0 5px rgb(20, 20, 20);
    transition: .75s ease-in-out;
 }
@@ -594,6 +602,7 @@ main {
    padding: 0;
    width: 350px;
    height:275px;
+   margin-top: 30rem;
 }
 .button {
    display: flex;

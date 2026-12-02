@@ -15,10 +15,7 @@
 
 
 <body>
-  <video autoplay muted loop playsinline width="100%">
-      <source src="images/hero-video.mp4" type="video/mp4">
-  </video>
-
+<div class="top">
   <nav class="main-nav">
     <a id="logo" href="index.html"><img src="images/white-logo.png" width="50px" height="auto"></a>
     <input type="checkbox" id="sidebar-active">
@@ -30,11 +27,10 @@
           <label for="sidebar-active" class="close-sidebar-button">
             <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg>
           </label>
-        <a class="home-link" href="index.html">HOME</a>
-        <a class="portfolio-link" href="#container">PORTFOLIO</a>
+        <a class="portfolio-link" href="index.html">PORTFOLIO</a>
         <a class="wedding-link" href="weddings.html">WEDDINGS</a>
         <a class="about-me-link" href="#about-me-png">ABOUT ME</a>
-        <a class="contact-link" href="contact.html">CONTACT</a>
+  
       <script>
           const sidebarActive = document.getElementById('sidebar-active');
           const navLinks = document.querySelectorAll('.main-nav a');
@@ -46,6 +42,10 @@
       </script>
     </div>
   </nav>
+   <video autoplay muted loop playsinline width="100%">
+      <source src="images/hero-video.mp4" type="video/mp4">
+  </video>
+</div>
 
  <main>
     <div class="hero">
@@ -101,14 +101,7 @@
       </div>
     </div>
 
-    <div class="about-me-container">
-      <img id="about-me-png" src="Titles/about-me.png" atl="about me">
-      <img id="closeup" src="images/closeup.JPG" alt="fizzy wearing a blue button down smiling at the camera">
-        <div class="bio-text">
-          <p id="p-1">My name is Fizzy Tuitel and I am a videographer from West Michigan.</p>
-          <p id="p-2" style="text-indent: 20px;">My passion for filmmaking started when I was 11 years old, filming my friends skateboarding. I love to capture special moments with creativity and thoughtfulness in order to create meaningful messages for my clients. I would classify my work as colorful, energetic, and DIY. At the end of the day it's all about having fun!</p>
-        </div>
-   </div>
+  
 </main>
 
 
